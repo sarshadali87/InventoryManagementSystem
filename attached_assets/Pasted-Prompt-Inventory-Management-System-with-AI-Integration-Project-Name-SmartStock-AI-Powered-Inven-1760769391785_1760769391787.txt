@@ -1,0 +1,110 @@
+Prompt: Inventory Management System with AI Integration
+
+Project Name:
+SmartStock — AI-Powered Inventory Management System
+
+Objective:
+Develop a modern, responsive Inventory Management Web Application that enables businesses to track, manage, and forecast inventory efficiently. The system should feature secure user authentication, real-time analytics, and AI-powered insights to optimize stock levels, predict demand, and detect anomalies.
+
+⚙️ Core Functionalities
+🧾 1. User Authentication & Roles
+
+Secure login/signup using JWT, Firebase Auth, or Supabase.
+
+Role-based access control (Admin, Manager, Staff).
+
+Forgot password and 2FA support.
+
+Dashboard access based on user role.
+
+📦 2. Inventory Management
+
+Add, edit, delete, and view products.
+
+Product details: name, SKU, category, supplier, cost, price, quantity, reorder level.
+
+Real-time stock level updates and notifications for low inventory.
+
+Barcode/QR code generation & scanning support.
+
+Bulk import/export inventory (Excel/CSV).
+
+📊 3. Analytics Dashboard
+
+Total stock value, sales trends, and item performance charts.
+
+AI-driven insights such as “Top-selling products,” “Low-performing stock,” and “Predicted stock-out dates.”
+
+Visual charts using Recharts or Chart.js.
+
+🤖 4. AI Integration
+
+AI chatbot assistant (powered by OpenAI GPT or Google Gemini) to answer business-related inventory questions like:
+
+“Which item is running low?”
+
+“Predict sales for next month.”
+
+“Suggest reorder quantities.”
+
+AI-based demand forecasting using past sales data.
+
+Natural language query search: “Show me items below reorder level.”
+
+🧠 5. Automation & Notifications
+
+Email / SMS alerts for low stock or pending purchase orders.
+
+AI-suggested reordering list based on trends.
+
+Scheduled report generation.
+
+💼 6. Supplier & Purchase Management
+
+Manage suppliers (add/edit/view).
+
+Create purchase orders and track status.
+
+Record stock-in and stock-out entries.
+
+💰 7. Sales Module
+
+Create invoices, record customer details, and track payment status.
+
+Integration with POS systems or payment gateways (optional).
+
+🧩 Tech Stack Recommendations
+
+Frontend: React.js + Tailwind CSS + Next.js
+
+Backend: Node.js + Express.js or Django (Python)
+
+Database: MongoDB or PostgreSQL
+
+Auth: Firebase Auth / Supabase Auth / JWT
+
+AI Integration: OpenAI GPT-4 / Gemini API / LangChain
+
+Hosting: Vercel, Netlify, or AWS
+
+Optional: Flowise for AI agent integration (connected to your product data)
+
+🎨 UI/UX Design Requirements
+
+Clean, modern, dark/light mode dashboard.
+
+Sidebar navigation with icons (Inventory, Sales, Analytics, Settings).
+
+Responsive layout with mobile optimization.
+
+Animated charts and smooth transitions.
+
+🌐 Bonus Features (Optional)
+
+Multi-branch inventory tracking.
+
+Integration with accounting tools (QuickBooks, Xero).
+
+Exportable PDF reports.
+
+AI voice assistant (speech-to-text for commands).
